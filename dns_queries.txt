@@ -1,0 +1,15 @@
+DNS Query
+1.0.0.127.in-addr.arpa
+104.9.192.66.in-addr.arpa
+GRIMM.utelsystems.local
+_ldap._tcp.05b5292b-34b8-4fb7-85a3-8beef5fd2069.domains._msdcs.utelsystems.local
+_ldap._tcp.Default-First-Site-Name._sites.dc._msdcs.utelsystems.local
+_ldap._tcp.dc._msdcs.utelsystems.local
+google.com
+isc.org
+www.example.com
+www.example.notginh
+www.google.com
+www.isc.org
+www.l.google.com
+www.netbsd.org
